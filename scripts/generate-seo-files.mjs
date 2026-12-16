@@ -25,6 +25,7 @@ const paths = [
   "/about",
   "/our-work",
   "/contact",
+  "/service-areas",
   ...config.services.enabled.map((k) => `/services/${SERVICE_PATHS[k]}`),
 ];
 const xml = `<?xml version="1.0" encoding="UTF-8"?>

@@ -41,7 +41,7 @@ function Group({ title, items, home }: { title: string; items: string[]; home?: 
   );
 }
 
-export function ServiceArea() {
+export function ServiceArea({ showLink = true }: { showLink?: boolean }) {
   return (
     <section id="service-area" className="section-pad bg-background">
       <div className="container-page grid gap-10 lg:grid-cols-12 lg:gap-16">
@@ -68,6 +68,14 @@ export function ServiceArea() {
             <Phone />
             Call to check your area
           </a>
+          {showLink && (
+            <a
+              href="/service-areas"
+              className="mt-5 block font-semibold text-primary underline decoration-accent decoration-2 underline-offset-4 hover:text-accent"
+            >
+              See where we work and what we do there
+            </a>
+          )}
         </div>
         <div className="grid content-start gap-8 sm:grid-cols-2 lg:col-span-6 lg:pt-2">
           <Group title="Northwest Indiana" items={INDIANA} home="Trail Creek" />

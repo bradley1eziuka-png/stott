@@ -8,6 +8,7 @@ import {
   LOCATION_LABEL,
   REVIEWS,
 } from "@/lib/site-config";
+import { cn } from "@/lib/utils";
 import { ctaButton } from "./buttons";
 import { Stars } from "./stars";
 
@@ -27,7 +28,7 @@ export function Hero() {
   return (
     <>
       <section id="top" className="relative overflow-hidden bg-background">
-        <div className="container-page grid items-center gap-10 pb-12 pt-8 sm:pt-12 lg:grid-cols-12 lg:gap-12 lg:pb-16 lg:pt-14">
+        <div className="container-page grid grid-cols-1 items-center gap-10 pb-12 pt-8 sm:pt-12 lg:grid-cols-12 lg:gap-12 lg:pb-16 lg:pt-14">
           <div className="lg:col-span-7">
             <p
               className="rise eyebrow mb-5 flex items-center gap-3 text-accent"
@@ -57,7 +58,13 @@ export function Hero() {
               className="rise mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center"
               style={{ ["--d" as string]: "230ms" }}
             >
-              <a href="/contact#estimate" className={ctaButton({ variant: "red", size: "xl" })}>
+              <a
+                href="/contact#estimate"
+                className={cn(
+                  ctaButton({ variant: "red", size: "xl" }),
+                  "max-[400px]:h-auto max-[400px]:min-h-14 max-[400px]:whitespace-normal max-[400px]:px-6 max-[400px]:py-2.5 max-[400px]:text-center max-[400px]:text-[1.25rem] max-[400px]:leading-tight",
+                )}
+              >
                 Get a painting estimate
                 <ArrowRight />
               </a>

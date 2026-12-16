@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as OurWorkRouteImport } from './routes/our-work'
+import { Route as ServiceAreasRouteImport } from './routes/service-areas'
 import { Route as ServicesDrywallRepairRouteImport } from './routes/services.drywall-repair'
 import { Route as ServicesExteriorPaintingRouteImport } from './routes/services.exterior-painting'
 import { Route as ServicesFenceDeckStainingRouteImport } from './routes/services.fence-deck-staining'
@@ -37,6 +38,11 @@ const ContactRoute = ContactRouteImport.update({
 const OurWorkRoute = OurWorkRouteImport.update({
   id: '/our-work',
   path: '/our-work',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServiceAreasRoute = ServiceAreasRouteImport.update({
+  id: '/service-areas',
+  path: '/service-areas',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ServicesDrywallRepairRoute = ServicesDrywallRepairRouteImport.update({
@@ -73,6 +79,7 @@ export interface FileRoutesByFullPath {
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
   '/our-work': typeof OurWorkRoute
+  '/service-areas': typeof ServiceAreasRoute
   '/services/drywall-repair': typeof ServicesDrywallRepairRoute
   '/services/exterior-painting': typeof ServicesExteriorPaintingRoute
   '/services/fence-deck-staining': typeof ServicesFenceDeckStainingRoute
@@ -84,6 +91,7 @@ export interface FileRoutesByTo {
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
   '/our-work': typeof OurWorkRoute
+  '/service-areas': typeof ServiceAreasRoute
   '/services/drywall-repair': typeof ServicesDrywallRepairRoute
   '/services/exterior-painting': typeof ServicesExteriorPaintingRoute
   '/services/fence-deck-staining': typeof ServicesFenceDeckStainingRoute
@@ -96,6 +104,7 @@ export interface FileRoutesById {
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
   '/our-work': typeof OurWorkRoute
+  '/service-areas': typeof ServiceAreasRoute
   '/services/drywall-repair': typeof ServicesDrywallRepairRoute
   '/services/exterior-painting': typeof ServicesExteriorPaintingRoute
   '/services/fence-deck-staining': typeof ServicesFenceDeckStainingRoute
@@ -109,6 +118,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/contact'
     | '/our-work'
+    | '/service-areas'
     | '/services/drywall-repair'
     | '/services/exterior-painting'
     | '/services/fence-deck-staining'
@@ -120,6 +130,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/contact'
     | '/our-work'
+    | '/service-areas'
     | '/services/drywall-repair'
     | '/services/exterior-painting'
     | '/services/fence-deck-staining'
@@ -131,6 +142,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/contact'
     | '/our-work'
+    | '/service-areas'
     | '/services/drywall-repair'
     | '/services/exterior-painting'
     | '/services/fence-deck-staining'
@@ -143,6 +155,7 @@ export interface RootRouteChildren {
   AboutRoute: typeof AboutRoute
   ContactRoute: typeof ContactRoute
   OurWorkRoute: typeof OurWorkRoute
+  ServiceAreasRoute: typeof ServiceAreasRoute
   ServicesDrywallRepairRoute: typeof ServicesDrywallRepairRoute
   ServicesExteriorPaintingRoute: typeof ServicesExteriorPaintingRoute
   ServicesFenceDeckStainingRoute: typeof ServicesFenceDeckStainingRoute
@@ -178,6 +191,13 @@ declare module '@tanstack/react-router' {
       path: '/our-work'
       fullPath: '/our-work'
       preLoaderRoute: typeof OurWorkRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/service-areas': {
+      id: '/service-areas'
+      path: '/service-areas'
+      fullPath: '/service-areas'
+      preLoaderRoute: typeof ServiceAreasRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/services/drywall-repair': {
@@ -223,6 +243,7 @@ const rootRouteChildren: RootRouteChildren = {
   AboutRoute: AboutRoute,
   ContactRoute: ContactRoute,
   OurWorkRoute: OurWorkRoute,
+  ServiceAreasRoute: ServiceAreasRoute,
   ServicesDrywallRepairRoute: ServicesDrywallRepairRoute,
   ServicesExteriorPaintingRoute: ServicesExteriorPaintingRoute,
   ServicesFenceDeckStainingRoute: ServicesFenceDeckStainingRoute,

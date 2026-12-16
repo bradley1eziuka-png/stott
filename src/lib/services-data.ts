@@ -61,15 +61,15 @@ const BASE_SERVICES = {
     shortTitle: "Interior",
     cardCta: "View interior painting",
     intro:
-      "Maybe the paint is dated, scuffed, or just not you anymore. A new color on the walls can make a room feel brighter and more like your own. We paint interiors for homeowners in Michigan City, Trail Creek, and the surrounding area.",
-    eyebrow: "Interior Painting",
-    headline: "Ready to Change the Way a Room Feels?",
+      "Ready to change the way a room feels? Maybe the paint is dated, scuffed, or just not you anymore. A new color on the walls can make a room feel brighter and more like your own. We paint interiors for homeowners in Michigan City, Trail Creek, and the surrounding area.",
+    eyebrow: "Residential interior painting",
+    headline: "Interior Painting in Michigan City, IN",
     shortDescription:
       "Tired of looking at the same walls? Whether you're changing colors or cleaning up a room that's seen better days, we'll help you get the look you're after.",
     priority: true,
     metaTitle: "Interior Painters in Michigan City, IN | Stotts Extravagant Painting",
     metaDescription:
-      "Interior painting in Michigan City, Trail Creek, and nearby: walls, ceilings, trim, doors, and stairwells. Call (219) 304-4259 or request an estimate.",
+      "Interior painting in Michigan City, IN from a family-owned house painter in Trail Creek: walls, ceilings, trim, doors, and stairwells. Call (219) 304-4259.",
     explanation: {
       title: "Start with what you're not happy with.",
       paragraphs: [
@@ -136,15 +136,15 @@ const BASE_SERVICES = {
     shortTitle: "Exterior",
     cardCta: "View exterior painting",
     intro:
-      "Faded siding, worn trim, or paint that's seen better days can make a good house look tired. A repaint is one of the clearest ways to make a home look cared for again. We paint exteriors for homeowners across Northwest Indiana and Southwest Michigan.",
-    eyebrow: "Exterior Painting",
-    headline: "Is Your Home's Exterior Starting to Show Its Age?",
+      "Is your home's exterior starting to show its age? Faded siding, worn trim, or paint that's seen better days can make a good house look tired. A repaint is one of the clearest ways to make a home look cared for again. We paint exteriors for homeowners in Michigan City, Trail Creek, and across Northwest Indiana and Southwest Michigan.",
+    eyebrow: "Residential exterior painting",
+    headline: "Exterior Painting in Michigan City, IN",
     shortDescription:
       "Faded siding, worn trim, or a house that's ready for a new color? Give your exterior the attention it needs to look good again.",
     priority: true,
     metaTitle: "Exterior Painters in Michigan City, IN | Stotts Extravagant Painting",
     metaDescription:
-      "Exterior house painting in Michigan City and nearby: siding, trim, garage doors, and accents. Family-owned, based in Trail Creek. Call (219) 304-4259.",
+      "Exterior house painting in Michigan City, IN: siding, trim, garage doors, and accents. Family-owned contractor based in Trail Creek. Call (219) 304-4259.",
     explanation: {
       title: "The outside is what everyone sees first.",
       paragraphs: [
@@ -203,15 +203,15 @@ const BASE_SERVICES = {
     shortTitle: "Fence & Deck",
     cardCta: "View staining services",
     intro:
-      "Sun, rain, and Lake Michigan winters are hard on outdoor wood. Over time, decks and fences fade, gray, and start to look worn. A fresh coat of stain can bring the color back and make the whole yard look better.",
-    eyebrow: "Fence & Deck Staining",
-    headline: "Your Deck and Fence Should Look Good, Too.",
+      "Your deck and fence should look good, too. Sun, rain, and Lake Michigan winters are hard on outdoor wood. Over time, decks and fences fade, gray, and start to look worn. A fresh coat of stain can bring the color back and make the whole yard look better.",
+    eyebrow: "Wood fences & decks",
+    headline: "Fence & Deck Staining in Michigan City, IN",
     shortDescription:
       "Your deck and fence take a beating from the weather. A fresh coat of stain can make a noticeable difference in how your outdoor space looks.",
     priority: true,
-    metaTitle: "Deck & Fence Staining, Michigan City | Stotts Extravagant Painting",
+    metaTitle: "Fence & Deck Staining Michigan City, IN | Stotts Extravagant Painting",
     metaDescription:
-      "Fence staining and deck staining in Michigan City and nearby. Bring faded, graying outdoor wood back without replacing it. Call (219) 304-4259 for an estimate.",
+      "Fence staining and deck staining in Michigan City, IN. Bring faded, graying outdoor wood back without replacing it. Based in Trail Creek. Call (219) 304-4259.",
     explanation: {
       title: "Outdoor wood takes a beating.",
       paragraphs: [
@@ -249,8 +249,8 @@ const BASE_SERVICES = {
         a: "Yes. Outdoor work needs dry conditions, so timing depends on the forecast.",
       },
       {
-        q: "Can you stain a fence or deck near Michigan City?",
-        a: "Yes. We stain fences and decks in Michigan City, Trail Creek, and the surrounding Indiana and Michigan communities we serve. Send us a few details or call (219) 304-4259.",
+        q: "Do you stain fences and decks in Michigan City, IN?",
+        a: "Yes. We do fence staining and deck staining in Michigan City, Trail Creek, and the surrounding Indiana and Michigan communities we serve. Send us a few details or call (219) 304-4259.",
       },
     ],
     related: ["powerWashing", "exterior"],
@@ -268,15 +268,15 @@ const BASE_SERVICES = {
     shortTitle: "Drywall Repair",
     cardCta: "View drywall repair",
     intro:
-      "A dent from a doorknob, a crack that keeps coming back, a patch left from an old project. Paint doesn't hide those. It tends to make them easier to see. We repair damaged drywall so the wall looks right once it's painted.",
-    eyebrow: "Drywall Repair",
-    headline: "That Hole in the Wall Isn't Going to Fix Itself.",
+      "That hole in the wall isn't going to fix itself. A dent from a doorknob, a crack that keeps coming back, a patch left from an old project. Paint doesn't hide those. It tends to make them easier to see. We repair damaged drywall so the wall looks right once it's painted.",
+    eyebrow: "Repair for painting projects",
+    headline: "Drywall Repair in Michigan City, IN",
     shortDescription:
       "Holes, cracks, and damaged drywall can stand out even more after painting. We help get those problem areas ready for a better-looking finish.",
     priority: false,
     metaTitle: "Drywall Repair in Michigan City, IN | Stotts Extravagant Painting",
     metaDescription:
-      "Drywall repair for painting projects in Michigan City and nearby: holes, cracks, and dents patched before paint. Family-owned painter in Trail Creek, IN.",
+      "Drywall repair in Michigan City, IN as part of your painting project: holes, cracks, and dents patched before paint. Family-owned, based in Trail Creek.",
     explanation: {
       title: "Fix it before you paint over it.",
       paragraphs: [
@@ -334,14 +334,14 @@ const BASE_SERVICES = {
     shortTitle: "Power Washing",
     cardCta: "View power washing",
     intro:
-      "Dirt, mildew, and buildup can make an otherwise good-looking house, deck, or fence look worn down. Sometimes cleaning is all it takes. Other times it's the first step before painting or staining.",
-    eyebrow: "Power Washing",
+      "Sometimes what your exterior needs is a good cleaning. Dirt, mildew, and buildup can make an otherwise good-looking house, deck, or fence look worn down. Sometimes cleaning is all it takes. Other times it's the first step before painting or staining.",
+    eyebrow: "Siding, decks & fences",
     estimateCta: "Request an estimate",
     // No photos of actual power washing yet, so the gallery is labeled by what
     // the photos show (exterior projects), not as completed power washing work.
     galleryEyebrow: "Photo gallery",
     galleryTitle: "Exterior Projects",
-    headline: "Sometimes, What Your Exterior Needs Is a Good Cleaning.",
+    headline: "Power Washing in Michigan City, IN",
     shortDescription:
       "Dirt and buildup can make an otherwise good-looking exterior seem worn down. Power washing helps clean up those surfaces.",
     priority: false,

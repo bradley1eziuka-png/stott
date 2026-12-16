@@ -185,6 +185,14 @@ export function serviceJsonLd(service: { title: string; path: string; metaDescri
   });
 }
 
+/** Generic breadcrumb trail for non-service pages. */
+export function breadcrumbJsonLd(items: [string, string][]) {
+  return JSON.stringify({
+    "@context": "https://schema.org",
+    "@graph": [breadcrumbJson(items)],
+  });
+}
+
 function breadcrumbJson(items: [string, string][]) {
   return {
     "@type": "BreadcrumbList",

@@ -122,11 +122,11 @@ export function Services() {
           <SectionHeading
             className="lg:col-span-7"
             eyebrow="Our painting & home services"
-            title="What needs work around your home?"
+            title="House Painting Services in Michigan City, IN"
           />
           <p className="t-body text-muted-foreground lg:col-span-5 lg:justify-self-end">
-            From a single room to the outside of your house, we handle painting and related projects
-            throughout the Michigan City area.
+            From a single room to the outside of your house, we handle residential painting and
+            related projects for homeowners in Michigan City and Trail Creek.
           </p>
         </div>
 

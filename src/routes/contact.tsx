@@ -17,9 +17,9 @@ import { pageHead } from "@/lib/seo";
 export const Route = createFileRoute("/contact")({
   head: () =>
     pageHead({
-      title: "Request a Painting Estimate | Stotts Extravagant Painting",
+      title: "Painting Estimates in Michigan City, IN | Stotts Extravagant Painting",
       description:
-        "Call (219) 304-4259 or tell us about your project. Family-owned painters in Trail Creek, IN serving Michigan City and nearby.",
+        "Request a painting estimate from Stotts Extravagant Painting. Call (219) 304-4259 or send your project details. Based in Trail Creek, serving Michigan City, IN.",
       path: "/contact",
     }),
   component: Contact,

@@ -21,7 +21,7 @@ export function Reviews() {
       <div className="container-page">
         <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
           <div className="border-l-[6px] border-accent pl-6 sm:pl-8 lg:col-span-5">
-            <div className="flex items-end gap-5">
+            <div className="flex items-end gap-5 max-[360px]:gap-3">
               <p className="font-display text-[6.5rem] font-black leading-[0.8] tracking-[-0.02em] text-primary sm:text-[8rem]">
                 {REVIEWS.rating}
               </p>
