@@ -12,10 +12,11 @@ import { defineConfig } from "@leadconnector/vite-tanstack-config";
 //    page exists today. Legacy URLs with no equivalent (reviews, blog,
 //    interior staining, individual articles) are left alone and keep
 //    returning 404. Do not add a catch-all or homepage redirect for them.
-// 2. Trailing-slash variants of live pages, sent straight to the canonical
-//    no-slash URL in one 301 hop (the router's own slash redirect is a 307).
-// Each source is registered with and without a trailing slash so a legacy
-// URL never takes two hops. Applied on Vercel builds (Nitro → config.json).
+// Do NOT add "/page/" -> "/page" rules for live pages: Vercel matches the
+// slash and no-slash forms as the same route, so they redirect to themselves
+// (infinite loop). The router's own trailing-slash redirect handles those.
+// Each legacy source is registered with and without a trailing slash so it
+// never takes two hops. Applied on Vercel builds (Nitro → config.json).
 const LEGACY_REDIRECTS: Record<string, string> = {
   "/services/painting-interior": "/services/interior-painting",
   "/services/painting-exterior": "/services/exterior-painting",
@@ -26,24 +27,10 @@ const LEGACY_REDIRECTS: Record<string, string> = {
   "/services": "/",
   "/services/residential-painting": "/",
 };
-const LIVE_PATHS = [
-  "/about",
-  "/our-work",
-  "/contact",
-  "/service-areas",
-  "/services/interior-painting",
-  "/services/exterior-painting",
-  "/services/fence-deck-staining",
-  "/services/drywall-repair",
-  "/services/power-washing",
-];
 const REDIRECT_RULES: Record<string, { redirect: { to: string; status: number } }> = {};
 for (const [from, to] of Object.entries(LEGACY_REDIRECTS)) {
   REDIRECT_RULES[from] = { redirect: { to, status: 301 } };
   REDIRECT_RULES[`${from}/`] = { redirect: { to, status: 301 } };
-}
-for (const path of LIVE_PATHS) {
-  REDIRECT_RULES[`${path}/`] = { redirect: { to: path, status: 301 } };
 }
 
 export default defineConfig({
